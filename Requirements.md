@@ -1,4 +1,6 @@
 Welcome to our Gym Application!
+
+
 Cerinte:
 * Management antrenori personali de catre un administrator
 * Inregistrare /prelungire abonament client
